@@ -528,6 +528,9 @@
 /* ______________________________________________________________________________________________DESTINATION */
 
     /* Destination */
+    body{
+        background-color: #061b3c;
+    }
     .destination-page .destination-header {
         flex-direction: column;
         gap: 15px;
@@ -592,4 +595,3 @@
         font-size: 26px;
     }
 }
-
